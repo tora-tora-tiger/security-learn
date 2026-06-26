@@ -27,7 +27,7 @@
     "type": 1,
     "color": "#66cc66",
     "address": "localhost",
-    "port": 58888,
+    "port": 8080,
     "active": true,
     "whitePatterns": [
       {
